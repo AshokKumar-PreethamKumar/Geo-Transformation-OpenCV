@@ -1,6 +1,8 @@
 # Geometric Transformations Using OpenCV
 
 ---
+### Name:Ashok Kumar Preetham Kumar
+### Reg No:212224040032
 
 ## Aim
 
